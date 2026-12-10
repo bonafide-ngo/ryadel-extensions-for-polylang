@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Ryadel Extensions for Polylang
+ * Plugin Name:       Ryadel Extensions for Polylang (FORK)
  * Plugin URI:        https://github.com/Ryadel/ryadel-extensions-for-polylang
  * Description:       Extends Polylang: languages and translations in the WordPress REST API, inactive languages, per-language blocks.
  * Version:           1.1.0
